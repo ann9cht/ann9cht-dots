@@ -9,3 +9,5 @@
 !nvim/init.lua
 !wireplumber/**
 !yazi/**
+
+fcitx5/lotus-app-rules.conf
