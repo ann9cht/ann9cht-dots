@@ -1,0 +1,11 @@
+*
+
+!*/
+!.gitignore
+!caelestia/**
+!fcitx5/**
+!fish/config.fish
+!mpv/**
+!nvim/init.lua
+!wireplumber/**
+!yazi/**

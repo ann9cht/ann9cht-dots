@@ -1,0 +1,19 @@
+{
+    "apps": {
+        "browser": [
+            "firefox"
+        ],
+        "editor": [
+            "codium"
+        ],
+        "fileExplorer": [
+            "thunar"
+        ],
+        "shell": [
+            "fish"
+        ],
+        "terminal": [
+            "foot"
+        ]
+    }
+}
