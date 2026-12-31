@@ -10,4 +10,4 @@
 !wireplumber/**
 !yazi/**
 
-fcitx5/lotus-app-rules.conf
+fcitx5/conf/lotus-app-rules.conf
